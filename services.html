@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Creatarsh | Our Services</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #f8f9fa;
+      color: #222;
+    }
+
+    /* Navbar */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 50px;
+      background-color: #111;
+      color: #fff;
+    }
+
+    header img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+    }
+
+    header h1 {
+      font-size: 1.5em;
+      margin-left: 10px;
+      display: inline-block;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #00bcd4;
+    }
+
+    /* Page Title */
+    .page-header {
+      text-align: center;
+      padding: 60px 20px 20px;
+      background: linear-gradient(to right, #111, #333);
+      color: #fff;
+    }
+
+    .page-header h2 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    .page-header p {
+      font-size: 1.1em;
+      color: #ccc;
+    }
+
+    /* Product Grid */
+    .services-section {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+      padding: 50px;
+    }
+
+    .service-card {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .service-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .service-card-content {
+      padding: 20px;
+    }
+
+    .service-card-content h3 {
+      font-size: 1.3em;
+      margin-bottom: 10px;
+      color: #111;
+    }
+
+    .service-card-content p {
+      font-size: 0.95em;
+      color: #555;
+      margin-bottom: 15px;
+    }
+
+    .service-card-content a {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #00bcd4;
+      color: #fff;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .service-card-content a:hover {
+      background: #0097a7;
+    }
+
+    footer {
+      background: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 25px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo-section">
+      <img src="logo.png" alt="Creatarsh Logo">
+      <h1>Creatarsh</h1>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="page-header">
+    <h2>Our Creative Services</h2>
+    <p>High-quality digital solutions designed to grow your business and brand.</p>
+  </section>
+
+  <section class="services-section">
+
+    <!-- Product 1 -->
+    <div class="service-card">
+      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" alt="Web Development">
+      <div class="service-card-content">
+        <h3>Website Development</h3>
+        <p>Modern, responsive, and high-performing websites tailored to your brand’s identity.</p>
+        <a href=product-webdev.html>View Details</a>
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="service-card">
+      <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2" alt="App Development">
+      <div class="service-card-content">
+        <h3>App Development</h3>
+        <p>Build powerful mobile apps that deliver great user experiences and results.</p>
+        <a href=product-appdev.html>View Details</a>
+      </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="service-card">
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Logo Design">
+      <div class="service-card-content">
+        <h3>Logo & Branding</h3>
+        <p>Create a powerful identity that makes your brand unforgettable and unique.</p>
+        <a href=product-logo-branding.html>View Details</a>
+      </div>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="service-card">
+      <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f" alt="Social Media">
+      <div class="service-card-content">
+        <h3>Social Media Management</h3>
+        <p>Boost your digital presence and connect with your audience effectively.</p>
+        <a href="order.html?product=smm">View Details</a>
+      </div>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="service-card">
+      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" alt="Video Editing">
+      <div class="service-card-content">
+        <h3>Video Editing</h3>
+        <p>Professional, cinematic, and story-driven editing for YouTube and social platforms.</p>
+        <a href="order.html?product=videoedit">View Details</a>
+      </div>
+    </div>
+
+    <!-- Product 6 -->
+    <div class="service-card">
+      <img src="https://images.unsplash.com/photo-1521791055366-0d553872125f" alt="Graphic Design">
+      <div class="service-card-content">
+        <h3>Graphic Design</h3>
+        <p>Creative posters, flyers, and visuals that make your brand stand out.</p>
+        <a href="order.html?product=graphic">View Details</a>
+      </div>
+    </div>
+
+    <!-- Product 7 -->
+    <div class="service-card">
+      <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2" alt="SEO Services">
+      <div class="service-card-content">
+        <h3>SEO Optimization</h3>
+        <p>Rank your website higher on Google and attract more organic traffic.</p>
+        <a href="order.html?product=seo">View Details</a>
+      </div>
+    </div>
+
+    <!-- Product 8 -->
+    <div class="service-card">
+      <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0" alt="Marketing">
+      <div class="service-card-content">
+        <h3>Digital Marketing</h3>
+        <p>Comprehensive marketing strategies to grow your online visibility and sales.</p>
+        <a href="order.html?product=marketing">View Details</a>
+      </div>
+    </div>
+
+    <!-- Product 9 -->
+    <div class="service-card">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="Content Writing">
+      <div class="service-card-content">
+        <h3>Content Writing</h3>
+        <p>Engaging and SEO-friendly content that converts visitors into customers.</p>
+        <a href="order.html?product=content">View Details</a>
+      </div>
+    </div>
+
+    <!-- Product 10 -->
+    <div class="service-card">
+      <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0" alt="AI Automation">
+      <div class="service-card-content">
+        <h3>AI Automation Tools</h3>
+        <p>Custom-built automation tools to make your workflow faster and smarter.</p>
+        <a href="order.html?product=ai">View Details</a>
+      </div>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>© 2025 Creatarsh | Designed with ❤️ by Team Creatarsh</p>
+  </footer>
+
+</body>
+</html>

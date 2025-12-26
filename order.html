@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Place Your Order | Creatarsh</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #f5f5f5;
+      padding: 40px;
+    }
+    form {
+      max-width: 500px;
+      margin: auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    input, select, textarea, button {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background-color: #111;
+      color: #fff;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #00bcd4;
+    }
+  </style>
+</head>
+<body>
+  <h2 style="text-align:center;">Order Now</h2>
+
+  <form id="orderForm">
+    <input type="text" id="name" placeholder="Your Name" required />
+    <input type="email" id="email" placeholder="Email Address" required />
+    <select id="product">
+      <option value="Web Development">Web Development</option>
+      <option value="App Development">App Development</option>
+      <option value="Logo & Branding">Logo & Branding</option>
+      <option value="Poster Design">Poster Design</option>
+    </select>
+    <textarea id="message" rows="4" placeholder="Describe your project..." required></textarea>
+    <button type="submit">Submit Order</button>
+  </form>
+
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database.js"></script>
+
+  <script>
+    // 🔥 Replace with your Firebase Config
+    const firebaseConfig = {
+  apiKey: "AIzaSyCGXazxj0BrhoPbtZG-cMfVOCZUYgygsRI",
+  authDomain: "creatarsh-orders.firebaseapp.com",
+  projectId: "creatarsh-orders",
+  storageBucket: "creatarsh-orders.firebasestorage.app",
+  messagingSenderId: "727352889791",
+  appId: "1:727352889791:web:cc9e4e86e13f33cd97910a"
+};
+
+    const app = firebase.initializeApp(firebaseConfig);
+    const db = firebase.database(app);
+
+    document.getElementById('orderForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const product = document.getElementById('product').value;
+      const message = document.getElementById('message').value;
+
+      firebase.database().ref('orders').push({
+        name: name,
+        email: email,
+        product: product,
+        message: message,
+        time: new Date().toLocaleString()
+      });
+
+      alert('✅ Your order has been submitted successfully!');
+      document.getElementById('orderForm').reset();
+    });
+  </script>
+</body>
+</html>
